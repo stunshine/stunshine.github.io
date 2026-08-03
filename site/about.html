@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About - Patrick Monari</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="image-panel" style="background-image:url('images/backgrounds/bg-about.jpg'); background-position:center; background-size:cover;"></div>
+  <div class="content-panel">
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="site-title" href="index.html">Patrick Monari</a>
+        <nav class="site-nav">
+          <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html" class="active">About</a></li>
+          <li><a href="research.html">Research</a></li>
+          <li><a href="publications.html">Publications</a></li>
+          <li><a href="cv.html">CV</a></li>
+          <li><a href="in-the-news.html">In the News</a></li>
+          <li><a href="antiracism-learning-and-action-in-neuroscience.html">ALAN</a></li>
+          <li><a href="pluripotent-press.html">Pluripotent Press</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+
+      <p>I am a <a href="https://lsrf.org" target="_blank" rel="noopener">Life Sciences Research Foundation</a> postdoctoral fellow in the <a href="http://neuroetho.com/" target="_blank" rel="noopener">Sanguinetti Lab</a> at the University of Pennsylvania, where I explore the evolution and comparative neuroethology of social play. My work aims to uncover how the brain shapes communication and coordination across the lifespan.</p>
+      <p>Before joining Penn, I earned my PhD as a National Science Foundation Graduate Research Fellow in the <a href="https://marlerlab.psych.wisc.edu/" target="_blank" rel="noopener">Marler Lab</a> at the University of Wisconsin&ndash;Madison. While in the Marler Lab I studied the endocrinology and functional neuroplasticity of social behavior. My PhD work focused on the role of oxytocin in shaping cooperative behaviors between pair members of a monogamous rodent, the California mouse.</p>
+      <p>I hold a bachelor&rsquo;s degree in biology and psychology from Swarthmore College, and I previously worked as a behavioral neuroscience research assistant at Princeton University. I also spent time in New Zealand as a Fulbright scholar.</p>
+
+      <hr class="divider">
+
+      <h2 class="section-title contact-title">Get in touch</h2>
+      <div class="contact-block">
+        <p class="email"><span id="email-obf">pkmonari [at] sas.upenn.edu</span></p>
+
+        <div class="social-row">
+          <a href="#" class="social-pill" id="social-scholar" target="_blank" rel="noopener">Google Scholar</a>
+          <a href="#" class="social-pill" id="social-researchgate" target="_blank" rel="noopener">ResearchGate</a>
+        </div>
+        <div class="social-row">
+          <a href="#" class="social-pill" id="social-linkedin" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="#" class="social-pill" id="social-twitter" target="_blank" rel="noopener">Twitter / X</a>
+          <a href="#" class="social-pill" id="social-bluesky" target="_blank" rel="noopener">Bluesky</a>
+          <a href="#" class="social-pill" id="social-instagram" target="_blank" rel="noopener">Instagram</a>
+        </div>
+      </div>
+
+      <script>
+        (function () {
+          // Build the mailto link at runtime so the address isn't sitting in the page source as plain text/mailto.
+          var user = "pkmonari", domain = "sas.upenn.edu";
+          var span = document.getElementById("email-obf");
+          if (span) {
+            var link = document.createElement("a");
+            link.href = "mailto:" + user + "@" + domain;
+            link.textContent = user + "@" + domain;
+            span.replaceWith(link);
+          }
+          // Same idea for social links: assembled from parts rather than written out as full hrefs.
+          var socials = {
+            "social-linkedin":    ["https://www.", "linkedin.com/in/", "patrickmonari", "/"],
+            "social-twitter":     ["https://", "twitter.com/", "PatrickKMonari"],
+            "social-bluesky":     ["https://", "bsky.app/profile/", "patrickmonari.bsky.social"],
+            "social-researchgate":["https://www.", "researchgate.net/profile/", "Patrick_Monari"],
+            "social-scholar":     ["https://scholar.google.com/citations?user=rN9Yai0AAAAJ&hl=en&oi=ao"],
+            "social-instagram":   ["https://www.", "instagram.com/", "tactopoda", "/"]
+          };
+          Object.keys(socials).forEach(function (id) {
+            var el = document.getElementById(id);
+            if (el) el.setAttribute("href", socials[id].join(""));
+          });
+        })();
+      </script>
+
+    </main>
+
+    <footer class="site-footer">
+      &copy; Patrick Monari &middot; patrickmonari.com
+    </footer>
+  </div>
+</body>
+</html>
