@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{{ page.title }}</title>
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <div class="image-panel" style="background-image:url('{{ page.background }}'); background-position:{{ page.bg_position | default: 'center' }}; background-size:cover;"></div>
+  <div class="content-panel">
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="site-title" href="/index.html">Patrick Monari</a>
+        <nav class="site-nav">
+          <ul>
+          {%- for item in site.data.nav %}
+          <li><a href="{{ item.url }}"{% if item.id == page.nav_id %} class="active"{% endif %}>{{ item.label }}</a></li>
+          {%- endfor %}
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+{{ content }}
+
+    <footer class="site-footer">
+      &copy; Patrick Monari &middot; patrickmonari.com
+    </footer>
+  </div>
+</body>
+</html>

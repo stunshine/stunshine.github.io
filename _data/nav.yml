@@ -1,0 +1,24 @@
+- id: home
+  label: Home
+  url: /index.html
+- id: about
+  label: About
+  url: /about.html
+- id: research
+  label: Research
+  url: /research.html
+- id: publications
+  label: Publications
+  url: /publications.html
+- id: cv
+  label: CV
+  url: /cv.html
+- id: news
+  label: In the News
+  url: /in-the-news.html
+- id: alan
+  label: ALAN
+  url: /antiracism-learning-and-action-in-neuroscience.html
+- id: pluripotent
+  label: Pluripotent Press
+  url: /pluripotent-press.html

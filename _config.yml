@@ -1,0 +1,8 @@
+title: Patrick Monari
+url: "https://patrickmonari.com"
+baseurl: ""
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - vendor
