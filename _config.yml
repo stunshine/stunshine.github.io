@@ -1,4 +1,5 @@
 title: Patrick Monari
+description: "Postdoctoral fellow at the University of Pennsylvania studying ethology, endocrinology, and social neuroscience."
 url: "https://patrickmonari.com"
 baseurl: ""
 
@@ -6,3 +7,4 @@ exclude:
   - Gemfile
   - Gemfile.lock
   - vendor
+  - images/backgrounds/archive

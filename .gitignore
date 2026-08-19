@@ -3,3 +3,7 @@ _site/
 .jekyll-metadata
 vendor/
 Gemfile.lock
+
+# Full-resolution photo originals (kept locally, too large for the repo)
+images/backgrounds/archive/bg-about-v2-original.jpg
+.bundle/
